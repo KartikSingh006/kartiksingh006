@@ -1,5 +1,23 @@
 # 💫 About Me:
-🚀 About Me:<br>🔭 Current Project: Developing data-driven applications using Python and Flask.<br><br>📊 Focus: Transitioning from general development to Data Science and Analytical Insights.<br><br>🌱 Learning: Currently deepening my knowledge in Machine Learning algorithms and advanced data visualization libraries like Matplotlib and Seaborn.<br><br>🤝 Collaboration: Looking to contribute to open-source data science projects or community-led tech initiatives.<br><br>💬 Ask me about: Python automation, building RESTful APIs, or how data can tell a story.
+🚀 **About Me**
+
+👨‍💻 **Who I Am:** Third-year B.Tech Computer Science student specializing in Data Science at SRM University, Delhi-NCR Campus.
+
+🤖 **Interests:** Exploring Artificial Intelligence, Machine Learning, AI Agents, Data Science, and Enterprise Technology.
+
+💻 **Tech Stack:** Python, C++, SQL, Data Structures & Algorithms, and data analytics tools.
+
+☁️ **Exploring:** Microsoft Azure, Microsoft Fabric, AI-powered solutions, SAP S/4HANA, and enterprise automation.
+
+🏢 **Experience:** Former SDE Intern at Airtel B2B, where I explored ITSM, AI orchestration workflows, and automation.
+
+📜 **Certifications:** Microsoft Fabric Data Analytics, Azure AI Apps & AI Agent Development, and Microsoft AI Fundamentals.
+
+🤝 **Collaboration:** Open to collaborating on AI/ML projects, data-driven applications, automation, and impactful open-source initiatives.
+
+💬 **Ask me about:** Python, C++, Data Science, AI, SQL, and emerging enterprise technologies.
+
+🎯 **Currently focused on:** Building practical projects, strengthening problem-solving skills, and exploring how AI can transform businesses.
 
 
 ## 🌐 Socials:
