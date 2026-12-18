@@ -1,13 +1,26 @@
 # Hi, I'm Kartik Singh
 
-**Founder [@ Pour] · Creator of [GhostPatch CLI](https://www.npmjs.com/package/ghostpatch-cli) · Prev SDE Intern @ Bharti Airtel · President, GDG on Campus (SRMIST)**
+**Creator of [GhostPatch CLI](https://www.npmjs.com/package/ghostpatch-cli) · Prev SDE Intern @ Bharti Airtel · President, GDG on Campus (SRMIST)**
 
 B.Tech CSE (Data Science) '28 at SRMIST Delhi-NCR. I build local-first developer tools, AI agent orchestration workflows, and cloud-native enterprise systems across Microsoft Fabric, Azure AI, and SAP.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-singh-0109pk/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/KartikSingh006)
-[![npm](https://img.shields.io/badge/npm-ghostpatch--cli-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/ghostpatch-cli)
-[![Email](https://img.shields.io/badge/Email-kartik.singh.dav%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kartik.singh.dav@gmail.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/kartik-singh-0109pk/">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=flat&logo=linkedin&logoColor=A855F7" height="28" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/KartikSingh006">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=flat&logo=github&logoColor=A855F7" height="28" alt="GitHub" />
+  </a>
+  <a href="https://www.npmjs.com/package/ghostpatch-cli">
+    <img src="https://img.shields.io/badge/npm-ghostpatch--cli-0F172A?style=flat&logo=npm&logoColor=A855F7" height="28" alt="npm" />
+  </a>
+  <a href="https://ghostpatch-ten.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Docs-GhostPatch-7C3AED?style=flat&logo=vercel&logoColor=FFFFFF" height="28" alt="GhostPatch Docs" />
+  </a>
+  <a href="mailto:kartik.singh.dav@gmail.com">
+    <img src="https://img.shields.io/badge/Email-kartik.singh.dav%40gmail.com-0F172A?style=flat&logo=gmail&logoColor=A855F7" height="28" alt="Email" />
+  </a>
+</p>
 
 ---
 
@@ -15,12 +28,12 @@ B.Tech CSE (Data Science) '28 at SRMIST Delhi-NCR. I build local-first developer
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
-| **[GhostPatch CLI](https://github.com/KartikSingh006/ghostpatch)** | Published local-first security orchestrator (`npx ghostpatch-cli@latest .`) that runs Gitleaks, Trivy & Semgrep in parallel to detect multi-step attack chains. [Live Docs →](https://ghostpatch-ten.vercel.app/) | TypeScript · Node.js · Next.js |
-| **[Pour](https://github.com/KartikSingh006)** | Café discovery & payments platform built end-to-end (Android/iOS builds, merchant flows, Razorpay Route). | React Native · Node.js |
-| **[AI-SOC Agent Orchestrator](https://github.com/KartikSingh006/soc-ai-agent-integrated)** | Conversational analytics & AI agentic Django orchestration built around security operations workflows. | Python · Django · AI Agents |
-| **[ApexOps SAP Hub](https://github.com/KartikSingh006/Apexops-SAP-HUB)** | Enterprise operations hub exploring SAP S/4HANA & cloud automation patterns. | TypeScript · SAP |
-| **[SRM AI Pilot Pro](https://github.com/KartikSingh006/SRM-Ai-Pilot-Pro)** | Campus AI assistant & workflow prototype. | C++ · AI |
-| **[SmartDorm Flow](https://github.com/KartikSingh006/smartdorm-flow)** | Hostel inventory & maintenance complaint portal. | React · FastAPI · MySQL |
+| **[ghostpatch](https://github.com/KartikSingh006/ghostpatch)** | Universal local-first security orchestrator CLI (`npx ghostpatch-cli@latest .`) that runs Gitleaks, Trivy & Semgrep in parallel to detect multi-step attack chains. | TypeScript · Node.js |
+| **[ghostpatch-web](https://github.com/KartikSingh006/ghostpatch-web)** | Companion landing page, interactive rule explorer, and fix docs (`GP-101`–`GP-104`) for GhostPatch CLI. [Live Site →](https://ghostpatch-ten.vercel.app/) | Next.js · TypeScript · Tailwind |
+| **[soc-ai-agent-integrated](https://github.com/KartikSingh006/soc-ai-agent-integrated)** | Conversational analytics & AI agentic Django orchestration built around security operations workflows. | Python · Django · AI Agents |
+| **[Apexops-SAP-HUB](https://github.com/KartikSingh006/Apexops-SAP-HUB)** | Enterprise operations hub exploring SAP S/4HANA & cloud automation patterns. | TypeScript · SAP |
+| **[smartdorm-flow](https://github.com/KartikSingh006/smartdorm-flow)** | Hostel inventory & maintenance complaint portal. | TypeScript · React · FastAPI · MySQL |
+| **[need-gap-finder](https://github.com/KartikSingh006/need-gap-finder)** | Decision intelligence dashboard for identifying and analyzing consumer need gaps. | JavaScript · React · Vite · Recharts |
 
 ---
 
@@ -44,13 +57,13 @@ B.Tech CSE (Data Science) '28 at SRMIST Delhi-NCR. I build local-first developer
 
 - **Languages:** TypeScript · Python · C++ · SQL · JavaScript
 - **Backend & Data:** Node.js · Django · FastAPI · PostgreSQL · MySQL · MongoDB · Redis · Docker
-- **Frontend & Mobile:** React · Next.js · Tailwind CSS · Vercel
+- **Frontend & Deployment:** React · Next.js · Tailwind CSS · Vercel
 - **Cloud, AI & Enterprise:** Microsoft Azure · Microsoft Fabric · SAP Joule / S/4HANA · Gemini API · MCP
 
 ---
 
 ### Currently
 
-- Building and iterating on **GhostPatch** (`ghostpatch-cli` + web docs)
+- Building and iterating on **GhostPatch** (`ghostpatch-cli` + `ghostpatch-web`)
 - Preparing for **Summer 2027** Software Engineering, Cloud/AI & SAP Consulting roles
 - Open to collaborating on **developer tools, AI agents, and open-source security**
